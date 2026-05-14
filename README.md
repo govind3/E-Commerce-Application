@@ -65,6 +65,7 @@ https://product-site-assignment.netlify.app/
 - Used Formik and Yup for form handling and validation.
 - Used Tailwind CSS for responsive and fast UI development.
 - Used React Router DOM for navigation and protected routes.
+- Implemented a fake login system using localStorage and mock JWT token because no real authentication backend API was provided.
 - Used Axios for API integration and request handling.
 - Used localStorage to persist authentication and product/cart data.
 - Added reusable components to keep the project scalable and maintainable.
